@@ -1,5 +1,6 @@
-# Genova · Blu Jam November 2026 Report
+# Genova · November 2026 Reports
 
-Animated presentation by Genova AI Creative Studio.
+- Blu Jam: `/`
+- Pizza Lenuo: `/lenuo/`
 
 Navigate with arrow keys or Space, F for fullscreen, A to toggle the astronaut transition.

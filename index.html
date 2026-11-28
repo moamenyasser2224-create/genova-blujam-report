@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>جينوفا · تقرير نوفمبر 2026</title>
+<title>جينوفا · تقرير بلو جام · نوفمبر 2026</title>
 <style>
 /* VOICE: a confident agency report — calm, cinematic, numbers first.
    IDEA: a mission log from Genova's space studio; each slide is a card the astronaut turns.
@@ -153,10 +153,116 @@ const DAILY = {"dates": ["Oct 29", "Oct 30", "Oct 31", "Nov 01", "Nov 02", "Nov 
 
 const BRANDS = {
   lenuo: {
-    key:'lenuo', name:'بيتزا لينو', latin:'Pizza Lenuo', handle:'@lenuoksa', color:'#ff8a3d', kpi:null
+    key:'lenuo', name:'بيتزا لينو', latin:'Pizza Lenuo', handle:'@lenuoksa', color:'#ff8a3d', img:'ln',
+    tagline:'بيتزا على الحطب · مطعم إيطالي في جدة', goal:'الطلبات',
+    objectives:[
+      'ترسيخ لينو كمرجع البيتزا على الحطب والمطبخ الإيطالي في جدة.',
+      'تحويل الشهية إلى طلبات: كل منشور يقود إلى رابط طلب مباشر.',
+      'جعل لينو الخيار الأول لعشاء العائلة ولمّات الخميس والجمعة.'
+    ],
+    campaign:[
+      ['الأحد','عرض المنتج','وعي','الوصول'],
+      ['الاثنين','المطبخ والجودة','ثقة','الحفظ والمشاركة'],
+      ['الثلاثاء','المجتمع والعملاء','تفاعل','معدل التفاعل'],
+      ['الخميس','العائلة واللمّات','تحويل','نقرات رابط الطلب'],
+      ['الجمعة','العروض والطلب','تحويل','نقرات رابط الطلب']
+    ],
+    campaignNote:'حملة الجمعة البيضاء يومي 26–27 نوفمبر بالتزامن مع نزول الرواتب.',
+    strategy:[
+      ['الإيقاع','5 أيام نشر أسبوعيًا الساعة 7:30 مساءً، قبل ذروة طلبات العشاء.'],
+      ['مزيج المحتوى','تصاميم أطباق فاخرة بهوية لينو، ولقطات الفرن والحطب والمطبخ، وريلز للشيف.'],
+      ['المنصات','تيك توك للاكتشاف، وإنستجرام واجهة البراند، وفيسبوك للمجتمع، وسناب شات للحضور اليومي المحلي.'],
+      ['الإعلانات','دعم المحتوى الأعلى أداءً بإعلانات موجهة لجمهور جدة في مواسم الرواتب ونهاية الأسبوع.']
+    ],
+    kpi:{
+      followers:1982, followersDelta:1.0, follows:30,
+      views:26542, viewers:2335, visits:890, visitsK:false, linkTaps:270, tapRate:'30%', addrTaps:0,
+      interactions:640, intPosts:300, intReels:169, intStories:171, er:2.4,
+      erNote:'التفاعلات ÷ المشاهدات. مشاهدات المتابعين ارتفعت 51% عن الشهر السابق.',
+      stat3:{label:'مشاهدات المتابعين', val:'9,139', chip:'+51%'},
+      allViews:39556, allLabel:'39.5K+', igViews:26542, ttViews:10014, scViews:'3K+'
+    },
+    daily:{"dates": ["Oct 29", "Oct 30", "Oct 31", "Nov 01", "Nov 02", "Nov 03", "Nov 04", "Nov 05", "Nov 06", "Nov 07", "Nov 08", "Nov 09", "Nov 10", "Nov 11", "Nov 12", "Nov 13", "Nov 14", "Nov 15", "Nov 16", "Nov 17", "Nov 18", "Nov 19", "Nov 20", "Nov 21", "Nov 22", "Nov 23", "Nov 24", "Nov 25", "Nov 26", "Nov 27"], "vals": [298, 470, 238, 805, 816, 663, 833, 928, 1334, 521, 1508, 744, 540, 579, 249, 441, 546, 234, 466, 719, 336, 373, 577, 660, 259, 454, 386, 542, 385, 320]},
+    chartNote:'المشاهدات اليومية على إنستجرام (بدون مشاهدات فيسبوك)',
+    peaks:[{i:10,t:'ريل الشيف · 8 نوفمبر'}],
+    audience:{
+      women:58.9, men:41.1,
+      ages:[['13–17',0.2],['18–24',5.2],['25–34',29.9],['35–44',44.7],['45–54',14.4],['55–64',4.0],['+65',1.6]],
+      agesNote:'75% من المتابعين بين 25 و44 عامًا، وجمهور متوازن بين العائلات.',
+      countries:[['السعودية',85.3],['الجزائر',4.4],['مصر',2.9],['الأردن',0.6],['الإمارات',0.6]],
+      languages:[['العربية',81.6],['الإنجليزية',12.5],['الفرنسية',4.1]],
+      langNote:'أنشط وقت للمتابعين 6–9 مساءً، ويتطابق مع موعد النشر 7:30 م.',
+      formats:[['البوستات','18K',31,19,50],['الريلز','4.5K',14,67,19],['الستوري','3.7K',74,26,0]],
+      formatNote:'نصف مشاهدات البوستات جاءت من <b style="color:#e4a7ff">فيسبوك</b>، وثلثا مشاهدات الريلز من أشخاص لا يتابعون لينو بعد.',
+      extraLabel:'فيسبوك'
+    },
+    platforms:[
+      {name:'فيسبوك',col:'#4c8dff',big:10164,sub:'مشاهدة على صفحة Pizza Lenuo خلال 28 يومًا',stats:[['+30%','المشاهدات'],['+249%','التفاعل'],['+500%','المتابعات']],
+       top:[{img:'minced_pizza',title:'طازجة من النار',views:'6,736'},{img:'fried_shrimp',title:'سلطة الروبيان المقلي',views:'2,237'},{img:'grill_chicken',title:'سلطة الدجاج المشوي',views:'348'}]},
+      {name:'تيك توك',col:'#25f4ee',big:10014,sub:'مشاهدة على 18 فيديو من محتوى نوفمبر',stats:[['105','متابع'],['1,568','إعجاب']],
+       top:[{img:'kitchen',title:'من مطبخنا لطبقك',views:'6,031'},{img:'chef',title:'ريل الشيف',views:'595'},{img:'experience',title:'خبرة في كل حركة',views:'478'}]},
+      {name:'سناب شات',col:'#fffc00',bigText:'3K+',sub:'مشاهدة على فيديوهات Spotlight',stats:[['1.3K+','أعلى فيديو']],
+       top:[{img:'ravioli',title:'رافيولي',views:'1.3K+'},{img:'lasagna',title:'لازانيا وروبيان',views:'1K'},{img:'minced_pizza',title:'بيتزا الفرن',views:'118'}]}
+    ],
+    platTitle:'<span class="n">23K+</span> مشاهدة على <em>فيسبوك وتيك توك وسناب</em>',
+    reels:[
+      {img:'chef',title:'ليس الجميع يصنع بيتزتنا',date:'8 نوفمبر',views:'2.1K',l:39,c:2,r:8,s:10},
+      {img:'kitchen',title:'من مطبخنا لطبقك',date:'11 نوفمبر',views:'501',l:19,c:4,r:6,s:16},
+      {img:'steamed_shrimp',title:'سلطة الروبيان على البخار',date:'20 نوفمبر',views:'435',l:13,c:0,r:5,s:3}
+    ],
+    posts:[
+      {img:'minced_pizza',title:'طازجة من النار: لحم مفروم وفلفل وفطر',date:'13 نوفمبر',views:'7.1K',v:7100,l:17,c:1,r:6,s:3},
+      {img:'fried_shrimp',title:'سلطة الروبيان المقلي بالفطر والبارميزان',date:'27 نوفمبر',views:'2.4K',v:2400,l:9,c:0,r:3,s:3},
+      {img:'grill_seafood',title:'مشويات بحرية: نجيل وروبيان وكاليماري',date:'23 نوفمبر',views:'596',v:596,l:11,c:0,r:5,s:4},
+      {img:'grill_chicken',title:'سلطة الدجاج المشوي بأربعة أنواع خس',date:'24 نوفمبر',views:'539',v:539,l:9,c:2,r:4,s:3},
+      {img:'calamari',title:'كاليماري مقلي مع الليمون والصوص',date:'9 نوفمبر',views:'532',v:532,l:10,c:0,r:5,s:3}
+    ],
+    contentTitle:'البيتزا من الفرن <em>تتصدر المشهد</em>',
+    creatives:[
+      {img:'minced_pizza',kind:'بوست',title:'طازجة من النار · بيتزا اللحم المفروم',date:'13 نوفمبر',
+       stats:[['7.1K','مشاهدة على إنستجرام'],['6.7K','مشاهدة على فيسبوك'],['+14,175%','فوق متوسط منشورات الصفحة']],
+       why:'بيتزا تخرج من فرن الحطب مباشرة. الفرن الحقيقي واللون الذهبي يثبتان الوعد «على الحطب» في لقطة واحدة، فانتشر البوست بقوة على فيسبوك وإنستجرام.',
+       repeat:'لقطات الفرن والحطب لكل بيتزا جديدة، بكابشن يذكر المكونات ورابط طلب.'},
+      {img:'kitchen',kind:'ريل',title:'من مطبخنا لطبقك',date:'11 نوفمبر',
+       stats:[['6,031','مشاهدة على تيك توك'],['370','إعجاب على تيك توك'],['16','مشاركة على إنستجرام · الأعلى']],
+       why:'كواليس المطبخ بإيقاع سريع وموسيقى رائجة. يشعر المشاهد أنه داخل المطبخ، فكان الأعلى مشاركة وتعليقًا على إنستجرام وتخطى 6 آلاف مشاهدة على تيك توك.',
+       repeat:'ريل أسبوعي من المطبخ: التحضير، الفرن، خروج الطلب.'},
+      {img:'chef',kind:'ريل',title:'ليس الجميع يصنع بيتزتنا',date:'8 نوفمبر',
+       stats:[['2.1K','مشاهدة على إنستجرام'],['39','إعجاب · الأعلى'],['10','مشاركات']],
+       why:'الشيف يستعد أمام الكاميرا بثقة. الوجه الحقيقي والحرفة يبنيان الثقة في الجودة، فكان الأعلى إعجابًا هذا الشهر.',
+       repeat:'محتوى الشيف والفريق: الحرفة، العجين، والتقديم.'}
+    ],
+    insights:{
+      worked:[
+        'بوست «طازجة من النار» حقق 7.1K مشاهدة على إنستجرام و 6.7K على فيسبوك، أعلى بـ14,175% من متوسط منشورات الصفحة.',
+        'ريل «من مطبخنا لطبقك» تخطى 6,000 مشاهدة على تيك توك، وكان الأعلى مشاركة (16) وتعليقًا (4) على إنستجرام.',
+        'فيسبوك في صعود قوي خلال 28 يومًا: المشاهدات +30%، والتفاعل +249%، والمتابعات +500%.'
+      ],
+      didnt:[
+        'الوصول لحسابات جديدة على إنستجرام يحتاج دفعة إعلانية (2,335 حساب هذا الشهر).',
+        'الستوري متوسطها أقل من 100 مشاهدة، ومعظمها إعادة نشر للبوستات.',
+        'لا ضغطات على العنوان؛ الطلبات تمر عبر رابط الموقع (270 نقرة).'
+      ],
+      opp:[
+        'جمهور عائلي واضح: 85% داخل السعودية، و82% يتحدثون العربية، و75% بين 25 و44 عامًا.',
+        'المتابعون أنشط من 6 إلى 9 مساءً، وهو نفس موعد نشر لينو، فالتوقيت في مكانه.',
+        'نسبة النقر على الرابط 30% من زيارات الملف الشخصي، وهي فرصة جاهزة لمضاعفة الطلبات.'
+      ],
+      improve:[
+        'كابشن بالعربي السعودي أولًا مع سطر إنجليزي، فمعظم كابشن نوفمبر كان بالإنجليزية.',
+        'دعوة طلب واضحة برابط مباشر في كل بوست وستوري.',
+        'ستوري تفاعلية (تصويت على البيتزا، كواليس الفرن) وإضافة العنوان وزر الاتجاهات.'
+      ]
+    },
+    sum:{viewsBig:'<span class="n">39.5K+</span>',
+      viewsRows:[['إنستجرام','26,542'],['تيك توك','10,014'],['سناب شات','3K+']],
+      reachRows:[['مشاهدات المتابعين','+51%'],['زيارات الملف الشخصي','890']],
+      resRows:[['نقرات رابط الطلب','270'],['تفاعل على فيسبوك (+249%)','370']],
+      challenge:'توسيع الوصول لحسابات جديدة على إنستجرام بدعم إعلاني لأفضل الريلز، وتحويل المشاهدات إلى طلبات.'},
+    win:{big:'7.1K',text:'مشاهدة لبوست «طازجة من النار» على إنستجرام، و 6.7K على فيسبوك.'}
   },
   blujam: {
-    key:'blujam', name:'بلو جام', latin:'Blu Jam', handle:'@blujamksa', color:'#2f6bff',
+    key:'blujam', name:'بلو جام', latin:'Blu Jam', handle:'@blujamksa', color:'#2f6bff', img:'bj',
     tagline:'مخبز وحلويات أوروبية منذ 1950 · جدة', goal:'زيارات الفرع والطلبات',
     objectives:[
       'ترسيخ بلو جام كمخبز ومقهى التراث في جدة، يخبز منذ 1950.',
@@ -180,19 +286,38 @@ const BRANDS = {
     kpi:{
       followers:5580, followersDelta:0.6, net:30, follows:67,
       views:28971, viewers:3569, followerViews:13272,
-      visitsNum:1.4, visits:'1.4K', linkTaps:270, addrTaps:0,
+      visitsNum:1.4, visits:'1.4K', visitsK:true, linkTaps:270, tapRate:'19%', addrTaps:0,
+      erNote:'التفاعلات ÷ المشاهدات. 80% من تفاعلات البوستات من متابعين مخلصين.',
+      stat3:{label:'مشاهدات من غير المتابعين', val:'54%'}, allLabel:'51.5K',
       interactions:752, likes:556, intPosts:398, intReels:217, intStories:137, er:2.6,
       allViews:51494, igViews:28971, ttViews:15923, scViews:6600
     },
-    daily:DAILY,
+    daily:DAILY, chartNote:'',
     peaks:[{i:8,t:'ريل الحلويات + جولة الفرع'},{i:18,t:'بوست الكاونتر'}],
     audience:{
       women:76.8, men:23.2,
       ages:[['13–17',0.2],['18–24',3.6],['25–34',33.0],['35–44',44.1],['45–54',14.1],['55–64',3.6],['+65',1.4]],
       countries:[['السعودية',93.2],['مصر',1.6],['المغرب',0.5],['الهند',0.4],['أمريكا',0.3]],
       languages:[['العربية',86.2],['الإنجليزية',12.0],['الفرنسية',0.8]],
-      formats:[['البوستات','17K',51,44,5],['الريلز','6.5K',22,74,4],['الستوري','5.8K',51,45,4]]
+      formats:[['البوستات','17K',51,44,5],['الريلز','6.5K',22,74,4],['الستوري','5.8K',51,45,4]],
+      agesNote:'<b class="n" style="color:#fff">77%</b> من المتابعين بين 25 و44 عامًا.',
+      langNote:'العربية أولًا بنسبة 86%، وهذه فرصة لتوسيع الكابشن العربي.',
+      formatNote:'حوالي <b style="color:#e4a7ff">3 من كل 4</b> مشاهدات للريلز جاءت من أشخاص جدد لا يتابعون بلو جام بعد. الريلز هي محرك الاكتشاف.'
     },
+    platTitle:'<span class="n">22.5K</span> مشاهدة إضافية <em>خارج إنستجرام</em>',
+    contentTitle:'الريلز تنتشر، <em>والبوستات تبني الولاء</em>',
+    sum:{viewsBig:'<span class="n">51,494</span>',
+      viewsRows:[['إنستجرام','28,971'],['تيك توك','15,923'],['سناب شات','6,600']],
+      reachRows:[['مشاهدات من غير المتابعين','54%'],['زيارات الملف الشخصي','1.4K']],
+      resRows:[['نقرات رابط البايو','270'],['متابعون جدد','+67']],
+      challenge:'توسيع الوصول لحسابات جديدة على إنستجرام بدعم إعلاني لأفضل الريلز، وتحويل المشاهدات إلى زيارات وطلبات.'},
+    win:{big:'13.3K',text:'مشاهدة لفيديو «جولة داخل بلو جام» على إنستجرام وتيك توك، وريد فلفت 7.7K على 3 منصات.'},
+    platforms:[
+      {name:'تيك توك',col:'#25f4ee',big:15923,sub:'مشاهدة على 18 فيديو من محتوى نوفمبر',stats:[['381','متابع'],['933','إعجاب']],
+       top:[{img:'step_inside_reel',title:'جولة داخل بلو جام',views:'12.2K'},{img:'counter',title:'الكاونتر كل صباح',views:'504'},{img:'egg_mini',title:'ساندويتش البيض الميني',views:'403'}]},
+      {name:'سناب شات',col:'#fffc00',big:6600,sub:'مشاهدة على 8 فيديوهات منشورة',stats:[['5.1K','أعلى فيديو']],
+       top:[{img:'sweets_reel',title:'ريد فلفت',views:'5.1K'},{img:'counter',title:'الكاونتر كل صباح',views:'555'},{img:'cut_reel',title:'ريل الساندويتش',views:'367'}]}
+    ],
     tiktok:{views:15923, videos:18, followers:381, likes:933, top:[
       {img:'step_inside_reel',title:'جولة داخل بلو جام',views:'12.2K'},
       {img:'counter',title:'الكاونتر كل صباح',views:'504'},
@@ -251,7 +376,8 @@ const BRANDS = {
     }
   }
 };
-const ACTIVE = Object.values(BRANDS).filter(b => b.kpi);
+const ONLY = 'blujam';
+const ACTIVE = Object.values(BRANDS).filter(b => b.kpi && (!ONLY || b.key===ONLY));
 
 /* ================= HELPERS ================= */
 const ICON = {
@@ -295,26 +421,48 @@ add('cover','cover', () => { D=0; return `
   <div class="script rv" style="--d:1200;position:absolute;left:150px;bottom:110px;font-size:110px;direction:ltr">beyond reality</div>
   <div class="hint fadein">اضغط <kbd>→</kbd> أو انقر للبدء</div>`; });
 
-/* Executive summary */
-add('summary','', () => { const B=ACTIVE[0], k=B.kpi;
+const summary1 = (b) => { const k=b.kpi, S=b.sum;
   const card=(lbl,val,note,rows,hi)=>`<div class="card ${hi?'hi':''} rv" style="--d:${d(110)};flex:1">
-    <div class="lbl">${lbl}</div><div class="big">${val}</div><div class="note" style="margin-top:12px">${note}</div>
-    ${rows?`<div style="margin-top:22px;border-top:1px solid var(--line)">${rows.map(([a,b])=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)"><span style="font:500 21px/1 var(--ft);color:var(--mute)">${a}</span><span class="n" style="font:500 28px/1 var(--fn)">${b}</span></div>`).join('')}</div>`:''}
+    <div class="lbl">${lbl}</div><div class="big">${val}</div><div class="note" style="margin-top:10px">${note}</div>
+    <div style="margin-top:20px;border-top:1px solid var(--line)">${rows.map(([a,v])=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)"><span style="font:500 21px/1 var(--ft);color:var(--mute)">${a}</span><span class="n" style="font:500 28px/1 var(--fn)">${v}</span></div>`).join('')}</div>
   </div>`;
-  return `<div class="c">${head('الملخص التنفيذي · '+PERIOD,'شهر من <em>الأرقام القوية</em>')}
-    <div style="display:flex;gap:28px;margin-top:44px">
-      ${card('إجمالي المشاهدات · 3 منصات',num(k.allViews),'مشاهدات المحتوى على إنستجرام وتيك توك وسناب شات',[['إنستجرام',fmt(k.igViews)],['تيك توك',fmt(k.ttViews)],['سناب شات',fmt(k.scViews)]],true)}
-      ${card('إجمالي الوصول',num(k.viewers),'حساب فريد شاهد محتوى بلو جام على إنستجرام',[['مشاهدات من غير المتابعين','54%'],['زيارات الملف الشخصي','1.4K']])}
-      ${card('إجمالي النتائج',num(k.interactions),'تفاعل: إعجابات وتعليقات ومشاركات وحفظ',[['نقرات رابط البايو',fmt(k.linkTaps)],['متابعون جدد','+'+k.follows]])}
+  return `<div class="c">${head('الملخص التنفيذي · '+b.name+' · '+PERIOD,'شهر من <em>الأرقام القوية</em>')}
+    <div style="display:flex;gap:28px;margin-top:40px">
+      ${card('إجمالي المشاهدات',S.viewsBig,'على إنستجرام وتيك توك وسناب شات',S.viewsRows,true)}
+      ${card('إجمالي الوصول',num(k.viewers),'حساب فريد شاهد المحتوى على إنستجرام',S.reachRows)}
+      ${card('إجمالي النتائج',num(k.interactions),'تفاعل: إعجابات وتعليقات ومشاركات وحفظ',S.resRows)}
     </div>
-    <div style="display:flex;gap:28px;margin-top:28px">
-      <div class="card rv" style="--d:${d(120)};flex:1.25;display:flex;gap:28px;align-items:center">
-        <div style="flex:none;width:280px"><div class="lbl" style="color:var(--good)">أهم إنجاز في الشهر</div><div class="big n" style="color:var(--good);font-size:78px;margin-top:12px">13.3K</div></div>
-        <div class="note" style="color:var(--white);font-size:23px">مشاهدة لفيديو «جولة داخل بلو جام» على إنستجرام وتيك توك، منها 12.2K على تيك توك وحده. وريل الريد فلفت حقق 7.7K مشاهدة على 3 منصات.</div>
-      </div>
+    <div style="display:flex;gap:28px;margin-top:26px">
+      <div class="card rv" style="--d:${d(120)};flex:1.3;display:flex;gap:28px;align-items:center">
+        <div style="flex:none;width:250px"><div class="lbl" style="color:var(--good)">أهم إنجاز في الشهر</div><div class="big n" style="color:var(--good);font-size:78px;margin-top:12px">${b.win.big}</div></div>
+        <div class="note" style="color:var(--white);font-size:23px">${b.win.text}</div></div>
       <div class="card rv" style="--d:${d(120)};flex:1;display:flex;gap:28px;align-items:center">
-        <div style="flex:none;width:230px"><div class="lbl" style="color:var(--aurora)">تحدي الشهر القادم</div><div class="big" style="color:var(--aurora);font-size:56px;margin-top:16px;font-family:var(--ft);font-weight:700">الوصول</div></div>
-        <div class="note" style="color:var(--white);font-size:23px">توسيع الوصول لحسابات جديدة على إنستجرام بدعم إعلاني لأفضل الريلز، وتحويل المشاهدات إلى زيارات وطلبات.</div>
+        <div style="flex:none;width:220px"><div class="lbl" style="color:var(--aurora)">تحدي الشهر القادم</div><div style="font:700 52px/1.3 var(--ft);color:var(--aurora);margin-top:12px">الوصول</div></div>
+        <div class="note" style="color:var(--white);font-size:23px">${S.challenge}</div></div>
+    </div></div>${foot()}`; };
+
+/* Executive summary */
+add('summary','', () => { if(ACTIVE.length===1) return summary1(ACTIVE[0]); const L=BRANDS.lenuo, B=BRANDS.blujam;
+  const card=(lbl,total,note,rows,hi)=>`<div class="card ${hi?'hi':''} rv" style="--d:${d(110)};flex:1">
+    <div class="lbl">${lbl}</div><div class="big">${total}</div><div class="note" style="margin-top:10px">${note}</div>
+    <div style="margin-top:20px;border-top:1px solid var(--line)">${rows.map(([n,c,v])=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)"><span style="display:flex;gap:12px;align-items:center;font:500 22px/1 var(--ft)"><i style="width:9px;height:9px;border-radius:50%;background:${c}"></i>${n}</span><span class="n" style="font:500 30px/1 var(--fn)">${v}</span></div>`).join('')}</div>
+  </div>`;
+  const win=(b)=>`<div style="display:flex;gap:22px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)">
+      <span style="flex:none;width:130px;font:600 21px/1.3 var(--ft);color:var(--mute)">${b.name}</span>
+      <span class="n" style="flex:none;font:500 50px/1 var(--fn);color:var(--good);min-width:150px">${b.win.big}</span>
+      <span class="note" style="color:var(--white);font-size:21px">${b.win.text}</span></div>`;
+  return `<div class="c">${head('الملخص التنفيذي · '+PERIOD,'شهر من <em>الأرقام القوية</em> للبراندين')}
+    <div style="display:flex;gap:28px;margin-top:40px">
+      ${card('إجمالي المشاهدات',num(91050,{suf:'+'}),'على إنستجرام وتيك توك وسناب شات',[[L.name,L.color,L.kpi.allLabel],[B.name,B.color,B.kpi.allLabel]],true)}
+      ${card('إجمالي الوصول',num(L.kpi.viewers+B.kpi.viewers),'حساب فريد شاهد المحتوى على إنستجرام',[[L.name,L.color,fmt(L.kpi.viewers)],[B.name,B.color,fmt(B.kpi.viewers)]])}
+      ${card('إجمالي النتائج',num(L.kpi.interactions+B.kpi.interactions),'تفاعل: إعجابات وتعليقات ومشاركات وحفظ',[[L.name,L.color,fmt(L.kpi.interactions)],[B.name,B.color,fmt(B.kpi.interactions)]])}
+    </div>
+    <div style="display:flex;gap:28px;margin-top:26px">
+      <div class="card rv" style="--d:${d(120)};flex:1.6;padding:22px 32px"><div class="lbl" style="color:var(--good)">أهم إنجاز في الشهر</div>${win(L)}${win(B).replace('border-bottom:1px solid var(--line)','')}</div>
+      <div class="card rv" style="--d:${d(120)};flex:1;padding:22px 32px">
+        <div class="lbl" style="color:var(--aurora)">تحدي الشهر القادم</div>
+        <div style="font:700 50px/1.3 var(--ft);color:var(--aurora);margin-top:14px">الوصول لجمهور جديد</div>
+        <div class="note" style="color:var(--white);font-size:21px;margin-top:10px">دعم إعلاني لأفضل الريلز في البراندين، وتحويل المشاهدات إلى زيارات وطلبات.</div>
       </div>
     </div></div>${foot()}`; });
 
@@ -326,7 +474,7 @@ const divider = (b,i) => () => { D=0; return `
     <div class="rv" style="--d:500;font:400 30px/1.5 var(--ft);color:var(--mute);margin-top:22px">${b.tagline} · <span class="lat" style="color:var(--lav)">${b.handle}</span></div>
     <div class="rv" style="--d:650;display:flex;gap:16px;margin-top:44px;flex-wrap:wrap">
       <span class="brandpill" style="font-size:24px"><i style="background:${b.color};box-shadow:0 0 14px ${b.color}"></i>هدف الشهر: ${b.goal}</span>
-      <span class="brandpill" style="font-size:24px;background:transparent">إنستجرام · تيك توك · سناب شات</span>
+      <span class="brandpill" style="font-size:24px;background:transparent">${b.platforms.length>2?'إنستجرام · فيسبوك · تيك توك · سناب شات':'إنستجرام · تيك توك · سناب شات'}</span>
     </div>
   </div>`; };
 
@@ -377,41 +525,41 @@ const chart = (b) => {
 
 const perfSlide = b => () => { const k=b.kpi;
   const kcard = (label, val, extra, dl) => `<div class="card rv" style="--d:${d(100)}"><div class="lbl">${label}</div><div class="big" style="font-size:72px">${val}</div>${dl||''}<div class="note" style="margin-top:14px;font-size:20px">${extra}</div></div>`;
-  return `<div class="c">${head(b.name+' · أداء إنستجرام · '+PERIOD, '<span class="n">28,971</span> مشاهدة في <em>30 يومًا</em>')}
+  const visits = k.visitsK ? `<span class="n" data-count="${k.visitsNum}" data-dec="1" data-suf="K">${k.visits}</span>` : num(k.visits);
+  return `<div class="c">${head(b.name+' · أداء إنستجرام · '+PERIOD, `<span class="n">${fmt(k.views)}</span> مشاهدة في <em>30 يومًا</em>`)}
   <div style="display:grid;grid-template-columns:780px 1fr;gap:28px;margin-top:40px">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
-      ${kcard('نمو المتابعين',num(k.followers),`<span class="n">+${k.follows}</span> متابع جديد هذا الشهر`,up('+'+k.followersDelta+'%'))}
-      ${kcard('زيارات الملف الشخصي',`<span class="n" data-count="${k.visitsNum}" data-dec="1" data-suf="K">${k.visits}</span>`,`${fmt(k.linkTaps)} نقرة على رابط البايو (~19% من الزيارات)`,up('19%',' نسبة النقر'))}
-      ${kcard('تفاعلات المحتوى',num(k.interactions),`البوستات ${k.intPosts} · الريلز ${k.intReels} · الستوري ${k.intStories} · ${k.likes} إعجاب`)}
-      ${kcard('معدل التفاعل',num(k.er,{dec:1,suf:'%'}),'التفاعلات ÷ المشاهدات. 80% من تفاعلات البوستات من متابعين مخلصين.')}
+      ${kcard('نمو المتابعين',num(k.followers),`<span class="n">+${k.follows}</span> متابع جديد هذا الشهر`,up('+'+k.followersDelta.toFixed(1)+'%'))}
+      ${kcard('زيارات الملف الشخصي',visits,`${fmt(k.linkTaps)} نقرة على رابط البايو`,up(k.tapRate,' نسبة النقر'))}
+      ${kcard('تفاعلات المحتوى',num(k.interactions),`البوستات ${k.intPosts} · الريلز ${k.intReels} · الستوري ${k.intStories}`)}
+      ${kcard('معدل التفاعل',num(k.er,{dec:1,suf:'%'}),k.erNote)}
     </div>
     <div class="card hi rv" style="--d:${d(120)};padding:30px 34px 10px">
       <div style="display:flex;gap:56px;align-items:flex-end">
         <div><div class="lbl">المشاهدات</div><div class="big" style="font-size:72px">${num(k.views)}</div></div>
         <div><div class="lbl">الحسابات التي تم الوصول إليها</div><div class="mid" style="margin-top:14px">${num(k.viewers)}</div></div>
-        <div><div class="lbl">مشاهدات من غير المتابعين</div><div class="mid n" style="margin-top:14px">54%</div></div>
+        <div><div class="lbl">${k.stat3.label}</div><div class="mid n" style="margin-top:14px">${k.stat3.val}</div>${k.stat3.chip?up(k.stat3.chip):''}</div>
       </div>
-      <div style="margin-top:26px">${chart(b)}</div>
+      <div style="margin-top:22px">${chart(b)}</div>
+      ${b.chartNote?`<div class="note" style="font-size:16px;margin:-6px 0 8px">${b.chartNote}</div>`:''}
     </div>
   </div></div>
   <div class="src">المصدر: لوحة إنستجرام الاحترافية لآخر 30 يومًا. الخط اليومي منقول من رسم اللوحة.</div>${foot()}`; };
 
-const platforms = b => () => { const t=b.tiktok, s=b.snap;
-  const block=(name,logoCol,big,sub,stats,top,hi)=>`<div class="card ${hi?'hi':''} rv" style="--d:${d(140)};padding:24px 34px">
-    <div style="display:flex;justify-content:space-between;align-items:flex-start">
-      <div><div class="lbl" style="color:${logoCol};font-size:24px;font-weight:600">${name}</div><div class="big" style="font-size:70px;margin-top:8px">${big}</div><div class="note" style="margin-top:6px">${sub}</div></div>
-      <div style="display:flex;gap:30px">${stats.map(([v,l])=>`<div style="text-align:center"><div class="n" style="font:500 42px/1 var(--fn);text-align:center">${v}</div><div class="note" style="font-size:17px;margin-top:8px">${l}</div></div>`).join('')}</div>
-    </div>
-    <div style="display:flex;gap:20px;margin-top:20px">${top.map((x,i)=>`<div style="flex:1;display:flex;gap:16px;align-items:center;background:rgba(4,11,36,.5);border:1px solid var(--line);border-radius:18px;padding:10px">
-      <img src="assets/bj/${x.img}.jpg" alt="" style="width:60px;height:80px;object-fit:cover;border-radius:10px">
-      <div><div class="n" style="font:500 40px/1 var(--fn);color:${i?'var(--white)':logoCol}">${x.views}</div><div class="note" style="font-size:18px;margin-top:8px">${x.title}</div></div></div>`).join('')}</div>
+const platforms = b => () => { const P=b.platforms, n=P.length;
+  const col=(p,i)=>`<div class="card ${i===0?'hi':''} rv" style="--d:${d(140)};display:flex;flex-direction:column">
+    <div class="lbl" style="color:${p.col};font-size:26px;font-weight:700">${p.name}</div>
+    <div class="big" style="font-size:${n>2?72:84}px;margin-top:10px">${p.bigText?`<span class="n">${p.bigText}</span>`:num(p.big)}</div>
+    <div class="note" style="margin-top:8px">${p.sub}</div>
+    <div style="display:flex;gap:30px;margin-top:20px">${p.stats.map(([v,l])=>`<div><div class="n" style="font:500 36px/1 var(--fn);color:${v[0]==='+'?'var(--good)':'var(--white)'}">${v}</div><div class="note" style="font-size:17px;margin-top:6px">${l}</div></div>`).join('')}</div>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-top:auto;padding-top:22px">${p.top.map((x,k)=>`<div style="display:flex;gap:16px;align-items:center;background:rgba(4,11,36,.5);border:1px solid var(--line);border-radius:16px;padding:10px">
+      <img src="assets/${b.img}/${x.img}.jpg" alt="" style="width:54px;height:72px;object-fit:cover;border-radius:10px">
+      <div style="flex:1;font:400 19px/1.35 var(--ft);color:var(--mute)">${x.title}</div>
+      <div class="n" style="font:500 32px/1 var(--fn);color:${k?'var(--white)':p.col};padding-left:8px">${x.views}</div></div>`).join('')}</div>
   </div>`;
-  return `<div class="c">${head(b.name+' · تيك توك وسناب شات','<span class="n">22.5K</span> مشاهدة إضافية <em>خارج إنستجرام</em>')}
-  <div style="display:grid;gap:24px;margin-top:32px">
-    ${block('تيك توك',  '#25f4ee', num(t.views), `مشاهدة على ${t.videos} فيديو من محتوى نوفمبر`, [[fmt(t.followers),'متابع'],[fmt(t.likes),'إعجاب']], t.top, true)}
-    ${block('سناب شات', '#fffc00', num(s.views), `مشاهدة على ${s.videos} فيديوهات منشورة`, [['5.1K','أعلى فيديو']], s.top)}
-  </div></div>
-  <div class="src">المصدر: صفحات الحساب على تيك توك وسناب شات (المشاهدات حتى 28 نوفمبر).</div>${foot()}`; };
+  return `<div class="c">${head(b.name+' · المنصات الأخرى',b.platTitle)}
+  <div style="display:grid;grid-template-columns:repeat(${n},1fr);gap:26px;margin-top:36px;height:690px">${P.map(col).join('')}</div></div>
+  <div class="src">المصدر: لوحات وصفحات الحساب على كل منصة (المشاهدات حتى 28 نوفمبر).</div>${foot()}`; };
 
 const audience = b => () => { const a=b.audience;
   const hbar=(n,p,i,col='linear-gradient(270deg,#5f33fc,#8b6bff)')=>`<div style="display:grid;grid-template-columns:150px 1fr 80px;gap:14px;align-items:center;margin-top:16px">
@@ -427,16 +575,16 @@ const audience = b => () => { const a=b.audience;
       <div style="display:flex;gap:12px;align-items:flex-end;height:250px;margin-top:30px;direction:ltr">
       ${a.ages.map(([l,p],i)=>`<div style="flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:10px">
         <span class="n" style="font:500 17px/1 var(--fn);color:${p>30?'#fff':'var(--mute)'}">${p}%</span>
-        <span class="vbar" style="width:100%;height:${Math.max(p/44.1*170,4)}px"><i style="--d:${400+i*80};height:100%;background:${p>30?'linear-gradient(180deg,#8b6bff,#5f33fc)':'rgba(150,130,255,.28)'}"></i></span>
+        <span class="vbar" style="width:100%;height:${Math.max(p/Math.max(...a.ages.map(x=>x[1]))*170,4)}px"><i style="--d:${400+i*80};height:100%;background:${p>30?'linear-gradient(180deg,#8b6bff,#5f33fc)':'rgba(150,130,255,.28)'}"></i></span>
         <span class="n" style="font:400 14px/1 var(--fn);color:var(--faint)">${l}</span></div>`).join('')}</div>
-      <div class="note" style="margin-top:18px"><b class="n" style="color:#fff">77%</b> من المتابعين بين 25 و44 عامًا.</div>
+      <div class="note" style="margin-top:18px">${a.agesNote}</div>
     </div>
     <div class="card rv" style="--d:${d(110)}">
       <div class="lbl">أهم الدول</div>
       ${a.countries.map(([n,p],i)=>hbar(n,p,i)).join('')}
       <div class="lbl" style="margin-top:40px">أهم اللغات</div>
       ${a.languages.map(([n,p],i)=>hbar(n,p,i+5,'linear-gradient(270deg,#1cbefd,#6fd6ff)')).join('')}
-      <div class="note" style="margin-top:22px">العربية أولًا بنسبة 86%، وهذه فرصة لتوسيع الكابشن العربي.</div>
+      <div class="note" style="margin-top:22px">${a.langNote}</div>
     </div>
     <div class="card hi rv" style="--d:${d(110)}">
       <div class="lbl">المشاهدات حسب النوع: متابعون وغير متابعين</div>
@@ -444,15 +592,15 @@ const audience = b => () => { const a=b.audience;
         <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font:500 24px/1 var(--ft)">${n}</span><span class="n" style="font:500 36px/1 var(--fn)">${v}</span></div>
         <div style="display:flex;height:16px;border-radius:99px;overflow:hidden;margin-top:12px;background:rgba(150,130,255,.12)" class="bar">
           <i style="--d:${500+i*120};width:${f}%;background:#8b6bff;border-radius:0"></i><i style="--d:${560+i*120};width:${nf}%;background:#e4a7ff;border-radius:0"></i><i style="--d:${620+i*120};width:${fb}%;background:#3b2a8a;border-radius:0"></i></div>
-        <div style="display:flex;gap:18px;margin-top:10px;font:400 17px/1 var(--ft);color:var(--mute)"><span>متابعون ~${f}%</span><span>غير متابعين ~${nf}%</span></div></div>`).join('')}
-      <div class="note" style="margin-top:30px;color:#fff;font-size:23px">حوالي <b style="color:#e4a7ff">3 من كل 4</b> مشاهدات للريلز جاءت من أشخاص جدد لا يتابعون بلو جام بعد. الريلز هي محرك الاكتشاف.</div>
+        <div style="display:flex;gap:18px;margin-top:10px;font:400 17px/1 var(--ft);color:var(--mute)"><span>متابعون ~${f}%</span><span>غير متابعين ~${nf}%</span>${fb>=10?`<span>فيسبوك ~${fb}%</span>`:''}</div></div>`).join('')}
+      <div class="note" style="margin-top:30px;color:#fff;font-size:23px">${a.formatNote}</div>
     </div>
   </div></div><div class="src">المصدر: لوحة إنستجرام (الجمهور، والمشاهدات حسب نوع المحتوى). نسب المتابعين تقريبية من أعمدة اللوحة.</div>${foot()}`; };
 
 const bestContent = b => () => {
   const reelCard=(p,i)=>`<div class="rv z" style="--d:${d(130)};flex:1;display:flex;flex-direction:column">
      <div style="position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4;border:1px solid var(--line);background:#0b0f2e">
-      <img src="assets/bj/${p.img}.jpg" alt="${esc(p.title)}" style="width:100%;height:100%;object-fit:cover">
+      <img src="assets/${b.img}/${p.img}.jpg" alt="${esc(p.title)}" style="width:100%;height:100%;object-fit:cover">
       <span class="n" style="position:absolute;right:14px;top:14px;font:600 22px/1 var(--fn);background:rgba(4,11,36,.8);border-radius:12px;padding:8px 12px">#${i+1}</span>
      </div>
      <div style="margin-top:16px;font:500 21px/1.4 var(--ft);min-height:58px">${esc(p.title)}</div>
@@ -460,13 +608,13 @@ const bestContent = b => () => {
      <div style="margin-top:12px">${metrics(p)}</div>
    </div>`;
   const maxv = Math.max(...b.posts.map(p=>p.v));
-  return `<div class="c">${head(b.name+' · أفضل المحتوى أداءً','الريلز تنتشر، <em>والبوستات تبني الولاء</em>')}
+  return `<div class="c">${head(b.name+' · أفضل المحتوى أداءً',b.contentTitle)}
   <div style="display:grid;grid-template-columns:900px 1fr;gap:40px;margin-top:40px">
     <div><div class="lbl rv" style="--d:${d(60)};margin-bottom:18px">أفضل الريلز حسب المشاهدات · إنستجرام</div><div style="display:flex;gap:24px">${b.reels.map(reelCard).join('')}</div></div>
     <div><div class="lbl rv" style="--d:${d(60)};margin-bottom:8px">أفضل البوستات حسب المشاهدات · إنستجرام</div>
     ${b.posts.map((p,i)=>`<div class="rv l" style="--d:${d(110)};display:grid;grid-template-columns:40px 84px 1fr;gap:18px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)">
       <span class="n" style="font:500 26px/1 var(--fn);color:var(--lav)">${i+1}</span>
-      <div style="width:84px;height:104px;border-radius:14px;overflow:hidden;border:1px solid var(--line)"><img src="assets/bj/${p.img}.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>
+      <div style="width:84px;height:104px;border-radius:14px;overflow:hidden;border:1px solid var(--line)"><img src="assets/${b.img}/${p.img}.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>
       <div><div style="display:flex;justify-content:space-between;gap:14px;align-items:baseline">
           <span style="font:500 20px/1.4 var(--ft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:440px">${esc(p.title)}</span>
           <span class="n" style="font:500 32px/1 var(--fn);flex:none">${p.views}</span></div>
@@ -483,8 +631,8 @@ const creative = b => () => `<div class="c">${head(b.name+' · تحليل أدا
       <div style="position:relative;width:210px;height:280px;border-radius:18px;overflow:hidden;border:1px solid var(--line)">
         ${cr.ar?`<div style="position:absolute;inset:0;background:linear-gradient(170deg,#1b4fd6,#0a2a8a 70%,#061a5e);display:flex;flex-direction:column;justify-content:space-between;padding:52px 16px 16px">
             <span style="font:600 24px/1.6 var(--ft);color:#fff">${esc(cr.ar)}</span>
-            <img src="assets/bj/${cr.img}.jpg" alt="" style="width:74px;height:96px;object-fit:cover;border-radius:10px;border:2px solid rgba(255,255,255,.6);align-self:flex-end"></div>`
-          :`<img src="assets/bj/${cr.img}.jpg" alt="${esc(cr.title)}" style="width:100%;height:100%;object-fit:cover">`}
+            <img src="assets/${b.img}/${cr.img}.jpg" alt="" style="width:74px;height:96px;object-fit:cover;border-radius:10px;border:2px solid rgba(255,255,255,.6);align-self:flex-end"></div>`
+          :`<img src="assets/${b.img}/${cr.img}.jpg" alt="${esc(cr.title)}" style="width:100%;height:100%;object-fit:cover">`}
         <span style="position:absolute;right:10px;top:10px;font:600 16px/1 var(--ft);background:rgba(4,11,36,.82);border-radius:9px;padding:8px 10px">${cr.kind}</span>
       </div>
       <div style="display:flex;flex-direction:column;gap:14px">
@@ -516,7 +664,7 @@ ACTIVE.forEach((b,i) => {
   add(b.key,'dv',divider(b,i));
   add(b.key+'-overview','',overview(b));
   add(b.key+'-instagram','',perfSlide(b));
-  if(b.tiktok) add(b.key+'-tiktok-snapchat','',platforms(b));
+  if(b.platforms) add(b.key+'-platforms','',platforms(b));
   add(b.key+'-audience','',audience(b));
   add(b.key+'-content','',bestContent(b));
   add(b.key+'-creative','',creative(b));
